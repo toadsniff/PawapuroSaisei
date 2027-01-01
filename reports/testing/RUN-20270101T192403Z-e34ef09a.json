@@ -1,0 +1,34 @@
+{
+  "run": "RUN-20270101T192403Z-e34ef09a",
+  "utc": "2027-01-01T19:24:03.374812+00:00",
+  "command": "$BUILD/native $ROM 1",
+  "parent_sha256": "a1bfce91126b3792567a1d1a66c40e08e7eabc3d0ccce2920253118d9ac0be8f",
+  "executable": "ba48fc936809c96338beea06931829de7cb5f4764bb29cc0426124df364d3aa9",
+  "raw_exit": 79,
+  "hashes": {
+    "stdout.log": "791a22010ac5c4e5234c9acbd3ce648c1135ddb439f4de28e25f42fa01195bb8",
+    "task.bin": "e1e9dcf0cb467a33698e60d0efdeb50e643b5a28094fd781961a37af20c0c50c",
+    "list.bin": "44fb805b047ff5f4b00c2db156584786008b76462ca885c8edb4d6ee73162d80"
+  },
+  "inputs": {
+    "gen.py": "8d8242271915f2992436a72291e4d71395a37ade246f634e820645732daa9d6c",
+    "translator.sh": "4f68210b63dcb2b976e2f1c0d0d1006f267cfe0d0651e3347d738079f55a41ba",
+    "video.c": "70be58908f65d0f385c936642b29d3d84e0663df8e9ddfede8bf22af69bba469",
+    "video.sh": "a82eb1d4a5e105eefa5aace6ce3e296123c4e00f5c690dc6138f84a7b22ef4df",
+    "targets.json": "f1c6b2002a6efc2b2309715f2179dca12c39cb83fa4ec7d76c3270131ec8f1ae",
+    "link.sh": "a87db93d595bf89c3fdcc8b2eab5c656cb78893e45608ad85a32318f623b7e97",
+    "host.cpp": "4f59391e782f3252972424251edb3edcee1b99da698a129c2e741adc8c70501b",
+    "cgen.sh": "9c0b360d17c317f5af75d385642513de4f5916d27c62be359be1aed84307347c",
+    "bridge.h": "070d4fc280f1e466712479e576b23b3ac6f7669ef22f2f48b72a0b748dfe558b",
+    "hle.sh": "13adab909831c74ac24349a85e802b78944a97eaa0a3723c0194dfac6c855833",
+    "task.c": "da8a5a71142bf70ff3336a903c528e3cdd1ab4f4af5d41d71a9c2b9a2564df26",
+    "record.py": "d1c118025cb8b38526b4d2c30e9f6784f88dd62639106f02425d7f98ae658093",
+    "make.sh": "80d1ac37b70385c25da7fc8f5b00cee7137f8dd62367a31300e3de3a7f53f8cd",
+    "capture.py": "a6e73218fca595db8978b2d94089cf27ccfbf51b68efb592ea07c9d479ccacc1",
+    "record.h": "537f8f9a47e85c578fd71c198bea1498b9c7902b9d614e733f059df88073d638",
+    "pins.json": "2746cd11d32cef8445c23f3139ffc8c30d9548f2a024b1e27c76b64ffde77057"
+  },
+  "boundary": "STOP 79 at 800336b8 DMA=11 tasks=0 frames=1",
+  "last_rdp": null,
+  "note": "Build inputs listed at report creation in a changing development directory. Use the binary hash for identity. Earlier source variants are not shipped."
+}

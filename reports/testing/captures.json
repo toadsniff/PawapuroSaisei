@@ -1,0 +1,16 @@
+{
+  "PawapuroSaisei6-Swing.png": {
+    "run": "RUN-20270101T194317Z-8c524089",
+    "frame": 1950,
+    "slot": 0,
+    "triple_sha256": "8aab1a435bb4411fcef3efb217b570ac5b40423c8458b5b4d981eb895524f493",
+    "png_sha256": "902b808a772a2256baa5b98aaba941d0457250f09dd67fc35c9663e9975768e4"
+  },
+  "PawapuroSaisei6-Take.png": {
+    "run": "RUN-20270101T194824Z-09d9f4d4",
+    "frame": 1950,
+    "slot": 0,
+    "triple_sha256": "1d33a5d4e69b111a5740c25840cdc28ef41d389814d9762453a42e91e2541a7e",
+    "png_sha256": "32209efdd9405c661e97e43a5ef5377283c51aaccc0040fa95c838d4e8c8ef4a"
+  }
+}

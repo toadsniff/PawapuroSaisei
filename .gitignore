@@ -1,0 +1,17 @@
+/private/
+/win/
+/src/
+/video/
+/test/
+/cache/
+/u/
+/cli/
+/lib/
+/hle/
+*.z64
+*.n64
+*.v64
+*.bin
+*.exe
+*.sra
+__pycache__/

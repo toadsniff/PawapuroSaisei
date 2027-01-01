@@ -1,0 +1,1 @@
+make all -j5 ACCURATE_FPU=1 NO_ASM=1 OSD=0 VULKAN=0 NETPLAY=0 OPTFLAGS=-O1 SDL_CFLAGS="-I$inc/SDL2 -I$inc -I$inc/x86_64-linux-gnu" SDL_LDLIBS=-l:libSDL2-2.0.so.0 LIBPNG_CFLAGS="-I$inc/libpng16" LIBPNG_LDLIBS=-l:libpng16.so.16 MINIZIP_CFLAGS="-I$inc/minizip" MINIZIP_LDLIBS=-l:libminizip.so.1

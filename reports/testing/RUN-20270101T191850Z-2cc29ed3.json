@@ -1,0 +1,29 @@
+{
+  "run": "RUN-20270101T191850Z-2cc29ed3",
+  "utc": "2027-01-01T19:18:50.428846+00:00",
+  "command": "$BUILD/native $ROM 1",
+  "parent_sha256": "a1bfce91126b3792567a1d1a66c40e08e7eabc3d0ccce2920253118d9ac0be8f",
+  "executable": "80ec7aed64ca76f248ae58e12136ab7363be34cafd125ec4ba31f5af9314877f",
+  "raw_exit": 75,
+  "hashes": {
+    "stdout.log": "843e8e50be8d31312208dd3ce4029de4897cc1a25f3e928f498cf2401ac0149f",
+    "list.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "inputs": {
+    "link.sh": "8205a00f2113172d80719f50cf0f37aa0bef545a52a3d2f2fa8bfe653273a6b1",
+    "host.cpp": "2f6318df69180b9462d5e936b54a19d3d3d3cbd4f8725546b3ac0572d24f976e",
+    "cgen.sh": "9c0b360d17c317f5af75d385642513de4f5916d27c62be359be1aed84307347c",
+    "bridge.h": "070d4fc280f1e466712479e576b23b3ac6f7669ef22f2f48b72a0b748dfe558b",
+    "gen.py": "484685385773b4230148e014f767a4c104f6f317c06aaaa297d52af73101d1f0",
+    "hle.sh": "13adab909831c74ac24349a85e802b78944a97eaa0a3723c0194dfac6c855833",
+    "task.c": "da8a5a71142bf70ff3336a903c528e3cdd1ab4f4af5d41d71a9c2b9a2564df26",
+    "record.py": "d1c118025cb8b38526b4d2c30e9f6784f88dd62639106f02425d7f98ae658093",
+    "make.sh": "80d1ac37b70385c25da7fc8f5b00cee7137f8dd62367a31300e3de3a7f53f8cd",
+    "capture.py": "a6e73218fca595db8978b2d94089cf27ccfbf51b68efb592ea07c9d479ccacc1",
+    "record.h": "537f8f9a47e85c578fd71c198bea1498b9c7902b9d614e733f059df88073d638",
+    "pins.json": "2746cd11d32cef8445c23f3139ffc8c30d9548f2a024b1e27c76b64ffde77057"
+  },
+  "boundary": "STOP 75 at 80002c88 DMA=10 tasks=0 frames=0",
+  "last_rdp": null,
+  "note": "Build inputs listed at report creation in a changing development directory. Use the binary hash for identity. Earlier source variants are not shipped."
+}

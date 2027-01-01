@@ -1,0 +1,24 @@
+{
+  "command": [
+    "bash kit/tools.sh",
+    "PP6_SDL=1 bash kit/build.sh \"$ROM\"",
+    "bash kit/reference.sh",
+    "SDL_VIDEODRIVER=dummy python3 kit/run.py \"$ROM\" exhibition --view"
+  ],
+  "versions": {
+    "gcc": "14.2.0",
+    "cmake": "4.5.2",
+    "ninja": "1.13.2.git.kitware.jobserver-pipe-1",
+    "python": "3.12.16"
+  },
+  "target": "Linux x86_64",
+  "native": "ba2055314c3ced8af2fc1ca615e5ce6c1a6b980431ab872454c218ac43a33bf8",
+  "final_link": "PP6_SDL=1 bash ../kit/link.sh in test, with PP6_INC set to a local Debian header tree",
+  "build_time_utc": "2027-01-01T19:50:00.448031+00:00",
+  "runtime": "N64ModernRuntime e4342ae030a9d94aa97a81aafd3368ed7daa74df",
+  "cli": "005f21a4abec8dd34164a5f67ff0eab47a26a4ab1650d5d5c332e9c86f161ec9",
+  "translator_cpp_patched": "607e7411724b427793e3a2d72ee5e9e8c0b52759895a9c4ef63aabb3570264f2",
+  "controller_audit": "45 files, 25 records, 1961 states/port, 26 fault cases. Archive consistency only.",
+  "mupen_core": "218f8961e508e00ce3c96adbfb168c01a92c7f621fce7ae5b9fda97f09b29f22",
+  "wrong_input_exit": 1
+}

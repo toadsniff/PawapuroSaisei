@@ -1,0 +1,33 @@
+{
+  "run": "RUN-20270101T191935Z-cc1bf5fa",
+  "utc": "2027-01-01T19:19:35.407904+00:00",
+  "command": "$BUILD/native $ROM 1",
+  "parent_sha256": "a1bfce91126b3792567a1d1a66c40e08e7eabc3d0ccce2920253118d9ac0be8f",
+  "executable": "8cd2a26a35627f66d8c6c3dc1f15a6295dfe3217522088197284a429abff438b",
+  "raw_exit": 0,
+  "hashes": {
+    "stdout.log": "d854263be75888fcce055d4f8fa2885cb77be4bb7d7932d6c18e5682e3b4d142",
+    "guest.bin": "ae2980bfebd3357d6381a2a530c9d229dd0bbbc0f354c23ec434ec68849500a5",
+    "task.bin": "e1e9dcf0cb467a33698e60d0efdeb50e643b5a28094fd781961a37af20c0c50c",
+    "list.bin": "44fb805b047ff5f4b00c2db156584786008b76462ca885c8edb4d6ee73162d80"
+  },
+  "inputs": {
+    "video.sh": "119f64743035f21d3a96a16b86c6db765252391db7a3324f1c7fce40652d135a",
+    "gen.py": "f74adff501b52d4b693eb1faf657cd4e3c603d6c48f3c6781ed6bfc892751423",
+    "targets.json": "0ad1758ca18e85ddb1f0be4271a57bbdb30bf037e800d3c2ec136f315afd5abc",
+    "link.sh": "8205a00f2113172d80719f50cf0f37aa0bef545a52a3d2f2fa8bfe653273a6b1",
+    "host.cpp": "2f6318df69180b9462d5e936b54a19d3d3d3cbd4f8725546b3ac0572d24f976e",
+    "cgen.sh": "9c0b360d17c317f5af75d385642513de4f5916d27c62be359be1aed84307347c",
+    "bridge.h": "070d4fc280f1e466712479e576b23b3ac6f7669ef22f2f48b72a0b748dfe558b",
+    "hle.sh": "13adab909831c74ac24349a85e802b78944a97eaa0a3723c0194dfac6c855833",
+    "task.c": "da8a5a71142bf70ff3336a903c528e3cdd1ab4f4af5d41d71a9c2b9a2564df26",
+    "record.py": "d1c118025cb8b38526b4d2c30e9f6784f88dd62639106f02425d7f98ae658093",
+    "make.sh": "80d1ac37b70385c25da7fc8f5b00cee7137f8dd62367a31300e3de3a7f53f8cd",
+    "capture.py": "a6e73218fca595db8978b2d94089cf27ccfbf51b68efb592ea07c9d479ccacc1",
+    "record.h": "537f8f9a47e85c578fd71c198bea1498b9c7902b9d614e733f059df88073d638",
+    "pins.json": "2746cd11d32cef8445c23f3139ffc8c30d9548f2a024b1e27c76b64ffde77057"
+  },
+  "boundary": "DISPLAY 1 00077c00 144 AUDIO=0 DMA=10",
+  "last_rdp": null,
+  "note": "Build inputs listed at report creation in a changing development directory. Use the binary hash for identity. Earlier source variants are not shipped."
+}

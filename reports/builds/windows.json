@@ -1,0 +1,31 @@
+{
+  "utc_file_time": "2027-01-01T19:50:14.483886+00:00",
+  "toolchain": "Zig 0.14.1 x86_64-windows-gnu",
+  "command": "python3 kit/win.py",
+  "raw_exit": 0,
+  "format": "PE32+ executable for MS Windows 6.00 (console), x86-64, 6 sections",
+  "sha256": "a9d95b38d4abb7b96216738e3911de98680cd954b16ea21a7738843ce1f6c6e6",
+  "bytes": 31598080,
+  "imports": [
+    "GDI32.dll",
+    "USER32.dll",
+    "comdlg32.dll",
+    "bcrypt.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-crt-time-l1-1-0.dll",
+    "api-ms-win-crt-utility-l1-1-0.dll",
+    "KERNEL32.dll",
+    "api-ms-win-crt-filesystem-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-multibyte-l1-1-0.dll"
+  ],
+  "execution": "UNTESTED. Wine cmd preflight failed before any launch of the Windows preview.",
+  "objects": 96
+}

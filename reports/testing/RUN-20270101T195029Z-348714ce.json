@@ -1,0 +1,21 @@
+{
+  "run": "RUN-20270101T195029Z-348714ce",
+  "utc": "2027-01-01T19:50:29.468978+00:00",
+  "route": "intro",
+  "reference": true,
+  "viewer": false,
+  "cutoff": 32,
+  "rom_sha256": "a1bfce91126b3792567a1d1a66c40e08e7eabc3d0ccce2920253118d9ac0be8f",
+  "executable": "218f8961e508e00ce3c96adbfb168c01a92c7f621fce7ae5b9fda97f09b29f22",
+  "inputs": "",
+  "raw_exit": 0,
+  "completed": true,
+  "rendered": 32,
+  "artifacts": {
+    "calls": "c9db86e099a0bb30171922e4fed9803ca74d7be27d9a25457ef7435e698325b2",
+    "render001.bin": "eb54eb6c3f76754d363092bece274b9c8aab4b152b5139c5c68b53259540cb31",
+    "render030.bin": "a45b5cd11d7e413c3731c7f085f0dd4238b73014569a56e526eb5c7e218679ff",
+    "render032.bin": "a45b5cd11d7e413c3731c7f085f0dd4238b73014569a56e526eb5c7e218679ff",
+    "stdout.log": "fb3f0f49660ff2172993c971aef6875a62c5afd372398944e5ef528cacdb9a48"
+  }
+}

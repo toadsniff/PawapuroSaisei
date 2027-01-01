@@ -1,0 +1,22 @@
+{
+  "run": "RUN-20270101T195031Z-b2699a37",
+  "utc": "2027-01-01T19:50:31.636915+00:00",
+  "route": "intro",
+  "reference": false,
+  "viewer": false,
+  "cutoff": 32,
+  "rom_sha256": "a1bfce91126b3792567a1d1a66c40e08e7eabc3d0ccce2920253118d9ac0be8f",
+  "executable": "ba2055314c3ced8af2fc1ca615e5ce6c1a6b980431ab872454c218ac43a33bf8",
+  "inputs": "",
+  "raw_exit": 0,
+  "completed": true,
+  "rendered": 32,
+  "artifacts": {
+    "list.bin": "44fb805b047ff5f4b00c2db156584786008b76462ca885c8edb4d6ee73162d80",
+    "render001.bin": "eb54eb6c3f76754d363092bece274b9c8aab4b152b5139c5c68b53259540cb31",
+    "render030.bin": "a45b5cd11d7e413c3731c7f085f0dd4238b73014569a56e526eb5c7e218679ff",
+    "render032.bin": "a45b5cd11d7e413c3731c7f085f0dd4238b73014569a56e526eb5c7e218679ff",
+    "stdout.log": "a6083b3b5133791df12c01fc566cc36918ba5cea61edba0dccf833147aa39e49",
+    "task.bin": "e1e9dcf0cb467a33698e60d0efdeb50e643b5a28094fd781961a37af20c0c50c"
+  }
+}
